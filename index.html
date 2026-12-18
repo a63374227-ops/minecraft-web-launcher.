@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101810">
+  <title>Minecraft Web Launcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Minecraft Web Launcher home">
+      <span class="brand-mark">M</span>
+      <span>MINECRAFT <b>WEB</b></span>
+    </a>
+    <span class="status"><i></i> WEB LAUNCHER</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</div>
+      <h1>Choose your<br><span>version.</span></h1>
+      <p class="intro">A simple launcher-style home for your Minecraft Java versions.</p>
+
+      <section class="launcher-panel" aria-labelledby="choose-title">
+        <div class="panel-heading">
+          <div>
+            <div class="small-label">GAME INSTALLATION</div>
+            <h2 id="choose-title">Select a version</h2>
+          </div>
+          <span class="version-count">02 AVAILABLE</span>
+        </div>
+
+        <label class="select-label" for="version">Minecraft version</label>
+        <select id="version">
+          <option value="26.3">Minecraft 26.3</option>
+          <option value="26.2">Minecraft 26.2</option>
+        </select>
+
+        <div class="version-info">
+          <span class="cube">▦</span>
+          <div>
+            <strong id="selected-version">Minecraft 26.3</strong>
+            <small>Java Edition · Selected locally in this launcher</small>
+          </div>
+          <span class="ready">SELECTED</span>
+        </div>
+
+        <button id="launch" type="button">LAUNCH <span>↗</span></button>
+        <p id="message" class="message" role="status">Choose a version, then press Launch.</p>
+      </section>
+      <div class="footnote">UNOFFICIAL COMMUNITY PROJECT · NOT AFFILIATED WITH MOJANG OR MICROSOFT</div>
+    </section>
+
+    <section class="features">
+      <article><span>01</span><h3>Pick a version</h3><p>Switch between 26.3 and 26.2 from one menu.</p></article>
+      <article><span>02</span><h3>Browser-ready design</h3><p>Responsive interface that works on desktop and mobile browsers.</p></article>
+      <article><span>03</span><h3>Runtime comes next</h3><p>A compatible browser game engine must be integrated before the game can launch.</p></article>
+    </section>
+  </main>
+
+  <footer>Built as a launcher interface demo <span>◆</span> Minecraft is a trademark of Mojang Studios.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
